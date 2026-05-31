@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Santhosh B - Full Stack Developer, Prompt Engineer, and AIML student portfolio.">
+  <meta name="theme-color" content="#070B14">
+  <title>Santhosh B | Full Stack Developer</title>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="home">
+  <div class="loader" aria-hidden="true"><span>Santhosh B</span></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <header class="site-header" data-header></header>
+
+  <main>
+    <section class="hero section-noise" id="top">
+      <canvas class="particle-canvas" data-particles aria-hidden="true"></canvas>
+      <div class="spotlight" data-spotlight aria-hidden="true"></div>
+      <div class="hero-orbit" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </div>
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Full Stack Developer / Prompt Engineer / AIML Student</p>
+          <h1>Santhosh B</h1>
+          <p class="hero-role">I build <span id="typed-role"></span></p>
+          <p class="hero-tagline">Crafting Intelligent Digital Experiences Through Code, Creativity, and Innovation.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary magnetic" href="projects.html"><i class="fa-solid fa-layer-group"></i> View Projects</a>
+            <a class="btn btn-secondary magnetic" href="assets/resume/Santhosh_B_Resume.pdf" download><i class="fa-solid fa-download"></i> Download Resume</a>
+          </div>
+        </div>
+        <div class="hero-visual reveal" data-tilt>
+          <div class="profile-frame">
+            <img src="assets/images/profile.jpg" alt="Illustrated portrait card for Santhosh B" loading="eager">
+          </div>
+          <div class="floating-chip chip-one"><i class="devicon-fastapi-plain"></i> FastAPI</div>
+          <div class="floating-chip chip-two"><i class="devicon-postgresql-plain"></i> PostgreSQL</div>
+          <div class="floating-chip chip-three"><i class="fa-solid fa-wand-magic-sparkles"></i> Prompting</div>
+        </div>
+      </div>
+      <a class="scroll-indicator" href="#snapshot" aria-label="Scroll to overview"><span></span></a>
+    </section>
+
+    <section class="snapshot" id="snapshot">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Portfolio Snapshot</p>
+          <h2>Code, systems, and intelligent product thinking.</h2>
+        </div>
+        <div class="metric-grid">
+          <article class="glass-card metric-card reveal" data-tilt>
+            <strong data-counter="3">0</strong>
+            <span>Internship Experiences</span>
+          </article>
+          <article class="glass-card metric-card reveal" data-tilt>
+            <strong data-counter="10">0</strong>
+            <span>Technologies Learned</span>
+          </article>
+          <article class="glass-card metric-card reveal" data-tilt>
+            <strong data-counter="6">0</strong>
+            <span>Projects Completed</span>
+          </article>
+          <article class="glass-card metric-card reveal" data-tilt>
+            <strong data-counter="1200">0</strong>
+            <span>Learning Hours</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="featured-band">
+      <div class="container split-layout">
+        <div class="reveal">
+          <p class="eyebrow">Featured Project</p>
+          <h2>Employee Management System</h2>
+          <p>A complete employee management platform that helps companies manage employees from joining to resignation with clean workflows and modern backend architecture.</p>
+          <div class="badge-row">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>FastAPI</span><span>PostgreSQL</span>
+          </div>
+          <div class="hero-actions">
+            <a class="btn btn-primary magnetic" href="https://employee-management-system-psi-hazel.vercel.app/login.html" target="_blank" rel="noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+            <a class="btn btn-secondary magnetic" href="https://github.com/sannthosh-wq/employee-attendance-system" target="_blank" rel="noreferrer"><i class="fa-brands fa-github"></i> GitHub</a>
+          </div>
+        </div>
+        <a class="project-preview reveal" href="projects.html" data-tilt>
+          <img src="assets/images/project-preview.png" alt="Employee Management System preview" loading="lazy">
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <button class="back-to-top" data-back-top aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+  <footer class="site-footer" data-footer></footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.1.0/dist/typed.umd.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js"></script>
+  <script src="js/smooth-scroll.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/cursor.js"></script>
+  <script src="js/particles.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
